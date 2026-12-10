@@ -29,8 +29,6 @@ go.work.sum
 *.snap
 /traces/
 
-# Local Claude Code state
-.claude/
 
 # Editor / OS cruft
 .idea/
@@ -44,3 +42,8 @@ Thumbs.db
 
 # Internal strategy doc - kept local, not published
 /DIFFERENTIATION.md
+
+# AI assistant files (kept local)
+.claude/
+CLAUDE.md
+AGENTS.md
